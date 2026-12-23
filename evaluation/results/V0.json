@@ -1,0 +1,59 @@
+{
+  "scores": {
+    "questions": 3,
+    "hit@1": 0.3333333333333333,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "mrr": 0.5277777777777778
+  },
+  "details": [
+    {
+      "question": "Why did sales in China grow?",
+      "rank": 3,
+      "top": [
+        "AAPL_10-K_2026-09-26_financial_statements_075",
+        "AAPL_10-K_2026-09-26_financial_statements_074",
+        "AAPL_10-K_2026-09-26_mdna_004",
+        "AAPL_10-K_2026-09-26_risk_factors_046",
+        "AAPL_10-K_2026-09-26_risk_factors_047",
+        "AAPL_10-K_2026-09-26_financial_statements_073",
+        "AAPL_10-K_2026-09-26_mdna_003",
+        "AAPL_10-K_2026-09-26_financial_statements_076",
+        "AAPL_10-K_2026-09-26_financial_statements_071",
+        "AAPL_10-K_2026-09-26_financial_statements_072"
+      ]
+    },
+    {
+      "question": "Why was Nvidia less profitable on each sale in fiscal 2026?",
+      "rank": 4,
+      "top": [
+        "NVDA_10-K_2026-01-25_stock_and_buybacks_005",
+        "NVDA_10-K_2026-01-25_financial_statements_099",
+        "NVDA_10-K_2026-01-25_financial_statements_095",
+        "NVDA_10-K_2026-01-25_mdna_006",
+        "NVDA_10-K_2026-01-25_mdna_000",
+        "NVDA_10-K_2026-01-25_financial_statements_065",
+        "NVDA_10-K_2026-01-25_financial_statements_098",
+        "NVDA_10-K_2026-01-25_financial_statements_067",
+        "NVDA_10-K_2026-01-25_financial_statements_051",
+        "NVDA_10-K_2026-01-25_mdna_001"
+      ]
+    },
+    {
+      "question": "Which companies does Tesla depend on for its batteries, and why is that a risk?",
+      "rank": 1,
+      "top": [
+        "TSLA_10-K_2025-12-31_risk_factors_008",
+        "TSLA_10-K_2025-12-31_risk_factors_029",
+        "TSLA_10-K_2025-12-31_risk_factors_017",
+        "TSLA_10-K_2025-12-31_risk_factors_013",
+        "TSLA_10-K_2025-12-31_risk_factors_009",
+        "TSLA_10-K_2025-12-31_business_005",
+        "TSLA_10-K_2025-12-31_risk_factors_022",
+        "TSLA_10-K_2025-12-31_risk_factors_018",
+        "TSLA_10-K_2025-12-31_business_009",
+        "TSLA_10-K_2025-12-31_business_010"
+      ]
+    }
+  ]
+}

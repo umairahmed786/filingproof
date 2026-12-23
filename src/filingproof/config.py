@@ -8,6 +8,12 @@ EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"  # reads at most 512 tokens
 MAX_TOKENS = 400      # below 512, to leave room for a context line later
 OVERLAP_TOKENS = 50
 
+# Vector database
+QDRANT_URL = "http://localhost:6333"
+COLLECTION = "filings"
+VECTOR_SIZE = 384     # fixed by the embedding model
+BATCH_SIZE = 64       # chunks embedded at a time
+
 # form -> (item number, words the title must contain, our section name)
 SECTION_RULES = {
     "10-K": [
