@@ -6,7 +6,14 @@ build-backend = "setuptools.build_meta"
 name = "filingproof"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["requests", "beautifulsoup4", "lxml", "tokenizers>=0.23.1,<0.24"]
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "lxml",
+    "tokenizers>=0.23.1,<0.24",
+    "fastembed>=0.10,<0.11",
+    "qdrant-client>=1.21,<2",
+]
 
 [project.optional-dependencies]
 dev = ["pytest"]
