@@ -61,3 +61,28 @@ REQUIRED = {
     "10-K": ["business", "risk_factors", "mdna", "market_risk", "financial_statements"],
     "10-Q": ["financial_statements", "mdna", "market_risk", "risk_factors"],
 }
+
+# Words that tell us which company the question is about
+COMPANY_NAMES = {
+    "AAPL": "Apple",
+    "MSFT": "Microsoft",
+    "NVDA": "Nvidia",
+    "AMZN": "Amazon",
+    "TSLA": "Tesla",
+}
+
+COMPANY_WORDS = {
+    "AAPL": ["apple", "aapl", "iphone", "ipad", "macbook", "imac", "airpod", "apple watch",
+             "app store", "icloud", "siri"],
+    "MSFT": ["microsoft", "msft", "azure", "xbox", "linkedin", "github", "microsoft 365"],
+    "NVDA": ["nvidia", "nvda", "geforce", "cuda", "blackwell"],
+    "AMZN": ["amazon", "amzn", "aws", "alexa", "kindle", "whole foods", "twitch"],
+    "TSLA": ["tesla", "tsla", "cybertruck", "powerwall", "megapack", "model y", "supercharger"],
+}
+
+
+# Language model
+LLM_URL = "https://api.groq.com/openai/v1/chat/completions"
+LLM_MODEL = "openai/gpt-oss-120b"
+LLM_KEY_NAME = "GROQ_API_KEY"  # name of the variable in .env
+TOP_K = 5                         # chunks sent to the model
